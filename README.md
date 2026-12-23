@@ -65,4 +65,4 @@ Ghost Ship Games assigns the approval category on mod.io. New mods count as Sand
 - Music: Aiobahn +81
 - [Drunken Goddess Reflux on Steam](https://store.steampowered.com/app/4150720)
 
-This is an unofficial fan mod. Deep Rock Galactic and its assets belong to Ghost Ship Games, Drunken Goddess Reflux and Femme Soule belong to WHO YOU / Alliance Arts.
+Deep Rock Galactic by Ghost Ship Games. This is an unofficial fan mod.
