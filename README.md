@@ -49,7 +49,7 @@ Hats only show up during Yuletide.
 
 ## Approval category
 
-Ghost Ship Games assigns the approval category on mod.io. New mods count as Sandbox until they are reviewed; Verified has been requested for this one, since it only changes what you see and hear. See the [official guidelines](https://mod.io/g/drg/r/mod-guidelines-and-status-categories) for what each category means for save games and multiplayer.
+Ghost Ship Games has rated this mod Verified. It only changes what you see and hear. See the [official guidelines](https://mod.io/g/drg/r/mod-guidelines-and-status-categories) for what each category means for save games and multiplayer.
 
 ## Changelog
 
