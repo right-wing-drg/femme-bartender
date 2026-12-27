@@ -9,10 +9,14 @@ A Deep Rock Galactic mod that gives Lloyd the night off. Femme Soule from Drunke
 ## Features
 
 - Animated Femme, synced to Lloyd's own animations
-- Her voice lines from Drunken Goddess Reflux, a random one for each action
+- She raises her glass when you toast or shout "Rock and Stone" near the bar, and drinks along when you do
+- She is not amused if you throw your mug at her
+- 24 original voice lines from Drunken Goddess Reflux that fit what happens at the bar
 - Her bar music plays quietly at the bar and fades out as you walk away
+- Optional: more bar music. A different track from her game each time you enter the Space Rig
+- Optional: drinking music. One of three drinking songs starts with your first beer and changes as you get drunk, just like in her game
 - Lloyd's own clinking is muted
-- She has her own Christmas hat for Yuletide, drawn to match her. At other events she wears Lloyd's event hat. You can switch to Lloyd's hat or turn hats off.
+- She has her own Christmas hat for Yuletide, drawn to match her. During Yuletide you can switch to Lloyd's hat or turn hats off.
 - Music and voice volume can be set separately
 - Client-side: only you see and hear her, nobody else in the lobby needs the mod
 - Drinks, prices and effects stay exactly the same
@@ -23,7 +27,7 @@ A Deep Rock Galactic mod that gives Lloyd the night off. Femme Soule from Drunke
 
 **mod.io:** Subscribe on the [mod.io page](https://mod.io/g/drg/m/femme-bartender) or in game under Esc > Modding (search for "Femme Bartender").
 
-**mint:** Add the mod.io link `https://mod.io/g/drg/m/femme-bartender`, or download `FemmeBartender_1.1.zip` from [Releases](../../releases/latest) and add the file.
+**mint:** Add the mod.io link `https://mod.io/g/drg/m/femme-bartender`, or download `FemmeBartender_1.3.zip` from [Releases](../../releases/latest) and add the file.
 
 ## Settings
 
@@ -31,11 +35,13 @@ Open the Femme Bartender page in [Mod Hub](https://mod.io/g/drg/m/mod-hub) or [U
 
 | Setting | Range | Default |
 | --- | --- | --- |
-| Hat | Femme's hat, Lloyd's hat, no hat | Femme's hat |
+| Hat | Femme's hat, Lloyd's hat (only during Yuletide), no hat | Femme's hat |
+| More bar music | on or off | off |
+| Drinking music | on or off | off |
 | Music volume | 0 to 2 | 1 |
 | Voice volume | 0 to 2, with a Play button to test it | 1 |
 
-Hats only show up while an event is running.
+Hats only show up during Yuletide.
 
 ![Settings page in Mod Hub](images/settings.jpg)
 
@@ -46,6 +52,19 @@ Hats only show up while an event is running.
 Ghost Ship Games assigns the approval category on mod.io. New mods count as Sandbox until they are reviewed; Verified has been requested for this one, since it only changes what you see and hear. See the [official guidelines](https://mod.io/g/drg/r/mod-guidelines-and-status-categories) for what each category means for save games and multiplayer.
 
 ## Changelog
+
+**1.3**
+- New option "More bar music": a different track each time you enter the Space Rig
+- New option "Drinking music": three drinking songs from Drunken Goddess Reflux, a different one each time, changing as you get drunk
+- Both music options are off by default
+- Femme now raises her glass when you toast or shout "Rock and Stone" near the bar
+- She drinks when you drink, in four different ways
+- She gets offended when you throw your mug at her, and angry if you do it again
+- More than twice as many voice lines at the bar, and she no longer repeats a line until she has said the others
+- New gestures from her own game, so every moment at the bar has its own
+- She now says cheers when your drinks are poured, not when the menu opens
+- Lloyd's hats from other events are gone, and so is his moustache from the anniversary. His Christmas hat can still be picked during Yuletide
+- New "What's New" tab in Mod Hub, and one short message there after an update
 
 **1.1**
 - Added Femme's own Christmas hat, shown during Yuletide (new default)
